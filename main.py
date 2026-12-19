@@ -2,13 +2,9 @@ import os
 import shutil
 from pathlib import Path
 
-# Night Shift 03:00 Watch patch, moon-lamp mechanism. A huge
-# crescent moon and a desk lamp share one light cone over a
-# small robot operator typing at a console. The silhouette
-# story reads at sleeve size: night, work, one awake operator.
-# Lettering 03:00 WATCH and NIGHT SHIFT is crisp and correct,
-# unlike the generic robot-head patch cluster around rank 345,
-# which has no scene, no time, and no consequence.
+# Night Shift patch, receipt-chain mechanism. The robot
+# sold the night slot and holds receipt #8841 at the
+# console. Actor robot, victim operator, consequence receipt paid.
 SRC = Path(__file__).with_name("cartoon.jpg")
 
 
